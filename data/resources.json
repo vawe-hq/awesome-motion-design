@@ -1210,6 +1210,20 @@
     "checked": "2026-11-21"
   },
   {
+    "name": "Maestro by Ace Data Cloud",
+    "url": "https://docs.acedata.cloud/en/guides/maestro/maestro_videos",
+    "section": "Video editors, compositing and capture",
+    "description": "Adds animated captions to an existing clip by API and returns the exported video through an asynchronous task",
+    "pricing": "Paid",
+    "licence": null,
+    "tags": [
+      "video",
+      "captions",
+      "api"
+    ],
+    "checked": "2026-12-21"
+  },
+  {
     "name": "Natron",
     "url": "https://natrongithub.github.io",
     "section": "Video editors, compositing and capture",
