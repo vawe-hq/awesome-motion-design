@@ -146,6 +146,7 @@ Editors, compositors, 2D animation tools and recorders. Free and open-source too
 - [Kap](https://getkap.co) - Light screen recorder for macOS that saves GIF or video; development is slow. Open source (MIT).
 - [Kdenlive](https://kdenlive.org) - Multi-track video editor for Linux, Windows and macOS. Open source (GPL-3.0-or-later).
 - [Krita](https://krita.org) - Painting app with frame-by-frame animation tools. Open source (GPL-3.0-or-later).
+- [Maestro by Ace Data Cloud](https://docs.acedata.cloud/en/guides/maestro/maestro_videos) - Adds animated captions to an existing clip by API and returns the exported video through an asynchronous task. Paid.
 - [Natron](https://natrongithub.github.io) - Node-based compositing similar to Nuke. Open source (GPL-2.0-or-later).
 - [OBS Studio](https://obsproject.com) - Record and stream your screen and cameras. Open source (GPL-2.0-or-later).
 - [Olive](https://www.olivevideoeditor.org) - Node-based non-linear editor, still in early development. Open source (GPL-3.0-or-later).
