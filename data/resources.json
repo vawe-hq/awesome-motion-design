@@ -145,6 +145,19 @@
     "checked": "2026-11-21"
   },
   {
+    "name": "Kisto",
+    "url": "https://kisto.app",
+    "section": "Inspiration and reels",
+    "description": "Daily feed of animation and motion design work, searchable by technique, style and creator",
+    "pricing": "Free",
+    "licence": null,
+    "tags": [
+      "reel",
+      "gallery"
+    ],
+    "checked": "2026-12-27"
+  },
+  {
     "name": "Mobbin",
     "url": "https://mobbin.com",
     "section": "Inspiration and reels",

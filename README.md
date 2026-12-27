@@ -38,6 +38,7 @@ Where to look at finished work: reels, title design, web motion and UI flows. Ch
 - [CSS Design Awards](https://www.cssdesignawards.com) - Web design awards with a long archive of animated sites. Free.
 - [Dribbble](https://dribbble.com) - Designers post short motion shots and work in progress. Search "motion". Freemium.
 - [Film Grab](https://film-grab.com) - Large collection of film stills for framing, light and colour reference. Free.
+- [Kisto](https://kisto.app) - Daily feed of animation and motion design work, searchable by technique, style and creator. Free.
 - [Mobbin](https://mobbin.com) - Screens and flows from real mobile and web apps. Freemium.
 - [Motionographer](https://motionographer.com) - Daily showcase of motion design work, with interviews on how projects were made. Free.
 - [OpenProcessing](https://openprocessing.org) - Creative coding sketches you can read, run and fork. Freemium.
